@@ -1,0 +1,11 @@
+node_modules/
+.npm-cache/
+dist/
+build/
+.env*
+!.env.example
+.figma-token
+*.log
+*.tsbuildinfo
+.DS_Store
+_brand/*.png

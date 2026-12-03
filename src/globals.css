@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   TEKFORGE — design tokens
+   Source of truth: TEKFORGE Official Brand Identity (v1.0, Section 04 & 05).
+   Surface distribution: 60% light surfaces / 30% obsidian & slate / 10% forge.
+--------------------------------------------------------------------------- */
+
+@theme {
+  /* Figma Tekforge2 — chromatic architecture */
+  --color-forge: #ff3b00;
+  --color-forge-deep: #e23300;
+  --color-forge-soft: #ffede6;
+  --color-obsidian: #0f172a;
+  --color-obsidian-deep: #0a1020;
+  --color-obsidian-veil: #131d33;
+  --color-ink: #101114;
+  --color-ink-veil: #16181d;
+  --color-surface: #f8fafc;
+  --color-line: #e2e8f0;
+  --color-steel: #64748b;
+
+  /* Section 05 — Typographic scale */
+  --font-display: "Syne Variable", "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif,
+    system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace;
+
+  --shadow-card: 0 1px 2px rgb(15 23 42 / 0.06), 0 8px 24px -12px rgb(15 23 42 / 0.12);
+  --shadow-raised: 0 2px 4px rgb(15 23 42 / 0.08), 0 18px 40px -18px rgb(15 23 42 / 0.28);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-obsidian);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--color-forge);
+    color: white;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-forge);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* Page gutter — the brand's engineering grid */
+  .shell {
+    width: 100%;
+    max-width: 1240px;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .shell {
+      padding-inline: 2.5rem;
+    }
+  }
+
+  /* Mono metadata label: "SECTION 02 // MISSION" */
+  .kicker {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    line-height: 14px;
+    font-weight: 500;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+  }
+
+  /* Oversized watermark type behind a section header. */
+  .ghost {
+    font-family: var(--font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    line-height: 0.86;
+    user-select: none;
+    pointer-events: none;
+  }
+
+  .ghost--dark {
+    color: rgb(255 255 255 / 0.05);
+  }
+
+  .ghost--light {
+    color: rgb(15 23 42 / 0.055);
+  }
+
+  /* Content card, per Section 07 primitives */
+  .card {
+    background-color: white;
+    border: 1px solid var(--color-line);
+    border-radius: 1rem;
+    box-shadow: var(--shadow-card);
+  }
+
+  .hairline {
+    height: 1px;
+    width: 100%;
+    background-color: var(--color-line);
+  }
+}
+
+/* Forge gradient used on display headlines and metric figures. */
+@utility forge-gradient {
+  background-image: linear-gradient(96deg, #ff5a1f 0%, #ff3b00 46%, #e23300 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

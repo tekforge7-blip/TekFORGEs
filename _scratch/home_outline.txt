@@ -1,0 +1,747 @@
+FRAME x1312 y13 w1280 h7947 f=#ffffff bg=#ffffff
+  GROUP x1312 y13 w1280 h119 
+    FRAME x1312 y13 w1280 h41 f=#f8fafc bg=#f8fafc
+      FRAME x1513 y23 w129 h20 f=#ff3b00 bg=#ff3b00
+        T| Plus Jakarta Sans 800 10px UPPER | "ENROLLMENT OPEN" | #ffffff | x1521 y25
+      FRAME x1650 y25 w554 h16 
+        T| Plus Jakarta Sans 600 12px  | "Admissions currently active for Software Engineering, Applied AI, and Data Architecture cohorts." | #334155 | x1650 y25
+      FRAME x2212 y25 w178 h16 
+        FRAME x2216 y25 w174 h16 
+          T| Plus Jakarta Sans 700 12px  | "Explore Academic Divisions →" | #ff3b00 | x2216 y25
+    FRAME x1312 y54 w1280 h78 "Floating Pill Island Navigation Bar:margin"
+      FRAME x1376 y62 w1152 h62 "Floating Pill Island Navigation Bar"
+        FRAME x1400 y62 w1104 h62 f=#101114 bg=#101114 "Header"
+          RECTANGLE x1400 y62 w1104 h62 f=#ffffff "Header:shadow"
+          FRAME x1421 y76 w157 h34 
+            FRAME x1421 y76 w36 h34 f=IMAGE bg=IMAGE
+            FRAME x1467 y79 w111 h28 
+              T| Syne 800 20px  | "TEKFORGE" | #ffffff | x1467 y79
+          FRAME x1707 y85 w489 h16 "Nav"
+            FRAME x1707 y85 w40 h16 
+              T| Plus Jakarta Sans 700 12px UPPER | "HOME" | #ffffff | x1707 y85
+            FRAME x1775 y85 w46 h16 
+              T| Plus Jakarta Sans 700 12px UPPER | "ABOUT" | #a1a1aa | x1775 y85
+            FRAME x1848 y85 w65 h16 
+              T| Plus Jakarta Sans 700 12px UPPER | "ACADEMY" | #a1a1aa | x1848 y85
+            FRAME x1941 y85 w55 h16 
+              T| Plus Jakarta Sans 700 12px UPPER | "AGENCY" | #a1a1aa | x1941 y85
+            FRAME x2024 y85 w82 h16 
+              T| Plus Jakarta Sans 700 12px UPPER | "COMMUNITY" | #a1a1aa | x2024 y85
+            FRAME x2134 y85 w63 h16 
+              T| Plus Jakarta Sans 700 12px UPPER | "CONTACT" | #a1a1aa | x2134 y85
+          FRAME x2325 y75 w158 h36 f=#ff3b00 bg=#ff3b00
+            RECTANGLE x2325 y75 w158 h36 f=#ffffff
+            T| Plus Jakarta Sans 800 12px UPPER | "PROGRAM FINDER" | #ffffff | x2345 y85
+  FRAME x1312 y132 w1280 h1122 "Hero Section"
+    RECTANGLE x1592 y232 w720 h360 f=#ff3b00
+    FRAME x1312 y132 w1280 h1122 f=#ffffff bg=#ffffff "Hero Section paints"
+    FRAME x1376 y180 w1152 h978 
+      FRAME x1749 y189 w406 h16 
+        RECTANGLE x1749 y196 w20 h2 f=#ff3b00
+        T| JetBrains Mono 700 12px UPPER | "— TECHNOLOGY EDUCATION. PRACTICAL INNOVATION." | #64748b | x1777 y189
+      FRAME x1440 y229 w1024 h159 
+        T| Plus Jakarta Sans 800 72px  | "We Forge " | #0f172a | x1469 y231
+        FRAME x1807 y224 w623 h88 f=#ff3b00 bg=#ff3b00
+          T| Plus Jakarta Sans 800 72px  | "Tomorrow's Most" | #ffffff | x1823 y226
+        T| Plus Jakarta Sans 800 72px  | "Wanted " | #0f172a | x1589 y310
+        FRAME x1875 y306 w434 h82 f=#0f172a bg=#0f172a
+          T| Plus Jakarta Sans 800 72px  | "Tech Talent." | #ffffff | x1892 y311
+      FRAME x1568 y412 w768 h84 
+        T| Plus Jakarta Sans 500 20px  | "We empower ambitious individuals to master high-demand engineering and\ncreative capabilities, while connecting forward-thinking enterprises with\nindustry-ready talent and custom technical solutions." | #475569 | x1593 y412
+      FRAME x1408 y520 w1088 h62 
+        FRAME x1751 y529 w202 h52 f=#ff3b00 bg=#ff3b00
+          RECTANGLE x1751 y529 w202 h52 f=#ffffff
+          T| Plus Jakarta Sans 800 14px  | "Explore Programs →" | #ffffff | x1783 y545
+        FRAME x1970 y528 w183 h54 f=#f8fafc bg=#f8fafc
+          T| Plus Jakarta Sans 700 14px  | "Partner With Us ↗" | #0f172a | x2003 y545
+      FRAME x1408 y606 w1088 h16 
+        T| Plus Jakarta Sans 600 12px  | "Explore the TEKFORGE capability standard →" | #64748b | x1822 y606
+      FRAME x1440 y646 w1024 h439 
+        FRAME x1440 y678 w496 h383 f=#f8fafc bg=#f8fafc
+          FRAME x1481 y719 w414 h224 
+            FRAME x1481 y719 w414 h17 
+              T| JetBrains Mono 700 11px UPPER | "FOR ASPIRING TECH TALENT" | #ff3b00 | x1481 y719
+            FRAME x1481 y744 w414 h72 
+              T| Syne 800 30px  | "Build Your Career\nin Technology" | #0f172a | x1481 y744
+            FRAME x1481 y824 w414 h95 
+              T| Plus Jakarta Sans 400 14px  | "Whether launching your journey or advancing into senior\nengineering and product roles, master production-grade\nworkflows through immersive cohort mentorship and\ndefended capstone projects." | #475569 | x1481 y828
+          FRAME x1481 y979 w414 h41 
+            FRAME x1481 y996 w153 h24 
+              T| Plus Jakarta Sans 700 14px  | "Explore Programs" | #0f172a | x1481 y998
+              FRAME x1610 y996 w24 h24 f=#ff3b00 bg=#ff3b00
+                VECTOR x1618 y1005 w7 h4 f=#ffffff
+          RECTANGLE x1807 y631 w176 h176 f=#ff3b00
+        FRAME x1968 y678 w496 h383 f=#f8fafc bg=#f8fafc
+          FRAME x2009 y719 w414 h260 
+            FRAME x2009 y719 w414 h17 
+              T| JetBrains Mono 700 11px UPPER | "FOR ENTERPRISES & PARTNERS" | #64748b | x2009 y719
+            FRAME x2009 y744 w414 h108 
+              T| Syne 800 30px  | "Deploy Vetted\nEngineering\nTalent" | #0f172a | x2009 y744
+            FRAME x2009 y860 w414 h95 
+              T| Plus Jakarta Sans 400 14px  | "Access rigorously evaluated software engineers, designers,\nand data specialists trained on modern architectures, or\ncollaborate with our agency division to engineer bespoke\nenterprise systems." | #475569 | x2009 y864
+          FRAME x2009 y979 w414 h41 
+            FRAME x2009 y996 w169 h24 
+              T| Plus Jakarta Sans 700 14px  | "Hire Talent & Partner" | #0f172a | x2009 y998
+              FRAME x2154 y996 w24 h24 f=#0f172a bg=#0f172a
+                FRAME x2162 y1005 w8 h4 f=#ffffff bg=#ffffff
+                  VECTOR x2162 y1005 w7 h4 f=#ffffff
+          RECTANGLE x2335 y631 w176 h176 f=#ff3b00
+      FRAME x1440 y1109 w1024 h49 
+        FRAME x1440 y1142 w244 h16 
+          RECTANGLE x1440 y1146 w8 h8 f=#ff3b00
+          FRAME x1458 y1142 w120 h16 
+            T| Plus Jakarta Sans 700 12px  | "Practical knowledge" | #334155 | x1458 y1142
+        FRAME x1700 y1142 w244 h16 
+          RECTANGLE x1700 y1146 w8 h8 f=#ff3b00
+          FRAME x1718 y1142 w128 h16 
+            T| Plus Jakarta Sans 700 12px  | "Hands-on application" | #334155 | x1718 y1142
+        FRAME x1960 y1142 w244 h16 
+          RECTANGLE x1960 y1146 w8 h8 f=#64748b
+          FRAME x1978 y1142 w143 h16 
+            T| Plus Jakarta Sans 700 12px  | "Critical problem-solving" | #334155 | x1978 y1142
+        FRAME x2220 y1142 w244 h16 
+          RECTANGLE x2220 y1146 w8 h8 f=#64748b
+          FRAME x2238 y1142 w118 h16 
+            T| Plus Jakarta Sans 700 12px  | "Online-first delivery" | #334155 | x2238 y1142
+  FRAME x1312 y1254 w1280 h662 f=#f8fafc bg=#f8fafc "Institutional Difference Section"
+    FRAME x1376 y1335 w1152 h500 
+      FRAME x1408 y1335 w768 h208 
+        FRAME x1408 y1335 w768 h16 
+          T| JetBrains Mono 700 12px UPPER | "THE TEKFORGE DIFFERENCE" | #ff3b00 | x1408 y1335
+        FRAME x1408 y1359 w768 h120 
+          T| Syne 800 36px  | "Technology Education\nShould Be More Than Just\nLearning." | #0f172a | x1408 y1359
+        FRAME x1408 y1487 w768 h56 
+          T| Plus Jakarta Sans 400 16px  | "Most learning programs stop at theory or generic video tutorials. TEKFORGE is engineered around\nverifiable output, architectural understanding, and professional autonomy." | #475569 | x1408 y1495
+      FRAME x1408 y1599 w1088 h236 
+        FRAME x1408 y1599 w254 h236 f=#ffffff bg=#ffffff
+          FRAME x1433 y1624 w204 h28 
+            T| JetBrains Mono 700 20px  | "01" | #ff3b00 | x1433 y1624
+          FRAME x1433 y1660 w204 h36 
+            T| Plus Jakarta Sans 700 18px  | "Practical Learning" | #0f172a | x1433 y1668
+          FRAME x1433 y1704 w204 h78 
+            T| Plus Jakarta Sans 400 12px  | "Direct application of technology to\nbuild real solutions, moving far\nbeyond passive video\nconsumption." | #475569 | x1433 y1704
+        FRAME x1686 y1599 w254 h236 f=#ffffff bg=#ffffff
+          FRAME x1711 y1624 w204 h28 
+            T| JetBrains Mono 700 20px  | "02" | #ff3b00 | x1711 y1624
+          FRAME x1711 y1660 w204 h64 
+            T| Plus Jakarta Sans 700 18px  | "Problem-Solving\nMindset" | #0f172a | x1711 y1668
+          FRAME x1711 y1732 w204 h78 
+            T| Plus Jakarta Sans 400 12px  | "Developing critical thinking,\narchitectural debugging, and the\nability to solve complex, ambiguous\nproblems." | #475569 | x1711 y1732
+        FRAME x1964 y1599 w254 h236 f=#ffffff bg=#ffffff
+          FRAME x1989 y1624 w204 h28 
+            T| JetBrains Mono 700 20px  | "03" | #ff3b00 | x1989 y1624
+          FRAME x1989 y1660 w204 h64 
+            T| Plus Jakarta Sans 700 18px  | "Relevant Technical\nKnowledge" | #0f172a | x1989 y1668
+          FRAME x1989 y1732 w204 h78 
+            T| Plus Jakarta Sans 400 12px  | "Curricula continuously mapped to\nthe tools, workflows, and standards\ncurrently deployed by leading tech\ncompanies." | #475569 | x1989 y1732
+        FRAME x2242 y1599 w254 h236 f=#ffffff bg=#ffffff
+          FRAME x2267 y1624 w204 h28 
+            T| JetBrains Mono 700 20px  | "04" | #ff3b00 | x2267 y1624
+          FRAME x2267 y1660 w204 h64 
+            T| Plus Jakarta Sans 700 18px  | "Confidence Through\nCreation" | #0f172a | x2267 y1668
+          FRAME x2267 y1732 w204 h78 
+            T| Plus Jakarta Sans 400 12px  | "Building verified capability and real-\nworld confidence by authoring and\ndefending complete projects from\nscratch." | #475569 | x2267 y1732
+  FRAME x1312 y1916 w1280 h1751 f=#ffffff bg=#ffffff "Section - Academic Architecture & 6 Long-Term Divisions"
+    FRAME x1376 y2012 w1152 h1559 
+      FRAME x1408 y2012 w1088 h168 
+        FRAME x1408 y2012 w566 h168 
+          FRAME x1408 y2012 w566 h16 
+            T| JetBrains Mono 700 12px UPPER | "LONG-TERM ACADEMIC ARCHITECTURE" | #ff3b00 | x1408 y2012
+          FRAME x1408 y2036 w566 h144 
+            T| Syne 800 48px  | "Six Academic\nDivisions. Fifty-\nFour Programs." | #0f172a | x1408 y2036
+        FRAME x2100 y2120 w396 h60 
+          T| Plus Jakarta Sans 400 14px  | "TEKFORGE organizes its educational capabilities into 6\ncomprehensive schools spanning creative, technical,\noperational, and management domains." | #475569 | x2100 y2120
+      FRAME x1408 y2212 w1088 h58 
+        FRAME x1408 y2221 w114 h32 f=#ff3b00 bg=#ff3b00 "Button"
+          T| Plus Jakarta Sans 700 12px  | "All Schools (6)" | #ffffff | x1424 y2229
+        FRAME x1530 y2220 w147 h34 f=#f1f5f9 bg=#f1f5f9 "Button"
+          T| Plus Jakarta Sans 700 12px  | "School 01 — Design" | #334155 | x1547 y2229
+        FRAME x1685 y2220 w163 h34 f=#f1f5f9 bg=#f1f5f9 "Button"
+          T| Plus Jakarta Sans 700 12px  | "School 02 — Software" | #334155 | x1702 y2229
+        FRAME x1856 y2220 w162 h34 f=#f1f5f9 bg=#f1f5f9 "Button"
+          T| Plus Jakarta Sans 700 12px  | "School 03 — Data & BI" | #334155 | x1873 y2229
+        FRAME x2026 y2220 w163 h34 f=#f1f5f9 bg=#f1f5f9 "Button"
+          T| Plus Jakarta Sans 700 12px  | "School 04 — AI & Tech" | #334155 | x2043 y2229
+        FRAME x2197 y2220 w169 h34 f=#f1f5f9 bg=#f1f5f9 "Button"
+          T| Plus Jakarta Sans 700 12px  | "School 05 — Cyber & IT" | #334155 | x2214 y2229
+        FRAME x2374 y2220 w215 h34 f=#f1f5f9 bg=#f1f5f9 "Button"
+          T| Plus Jakarta Sans 700 12px  | "School 06 — Product & Growth" | #334155 | x2391 y2229
+      FRAME x1408 y2302 w1088 h1269 
+        FRAME x1408 y2310 w528 h421 f=#f8fafc bg=#f8fafc
+          FRAME x1441 y2343 w462 h290 
+            FRAME x1441 y2343 w462 h23 
+              FRAME x1441 y2346 w70 h16 
+                T| JetBrains Mono 700 12px UPPER | "SCHOOL 01" | #ff3b00 | x1441 y2346
+              FRAME x1808 y2343 w95 h23 f=#ffffff bg=#ffffff
+                T| JetBrains Mono 500 11px  | "10 Programs" | #475569 | x1819 y2346
+            FRAME x1441 y2374 w462 h72 
+              T| Syne 800 24px  | "Creative Design &\nDigital Arts" | #0f172a | x1441 y2382
+            FRAME x1441 y2454 w462 h39 
+              T| Plus Jakarta Sans 400 12px  | "Visual storytelling, design systems, and creative technology for products, motion,\nand digital brand experiences." | #475569 | x1441 y2454
+            FRAME x1441 y2501 w462 h108 
+              FRAME x1441 y2517 w103 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Graphic Design" | #1e293b | x1452 y2521
+              FRAME x1550 y2517 w91 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "UI/UX Design" | #1e293b | x1561 y2521
+              FRAME x1647 y2517 w104 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Product Design" | #1e293b | x1658 y2521
+              FRAME x1756 y2517 w85 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Web Design" | #1e293b | x1767 y2521
+              FRAME x1441 y2549 w113 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Digital Illustration" | #1e293b | x1452 y2553
+              FRAME x1560 y2549 w92 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Video Editing" | #1e293b | x1571 y2553
+              FRAME x1658 y2549 w109 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Motion Graphics" | #1e293b | x1669 y2553
+              FRAME x1773 y2549 w92 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "2D Animation" | #1e293b | x1784 y2553
+              FRAME x1441 y2582 w141 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "3D Design & Animation" | #1e293b | x1452 y2586
+              FRAME x1588 y2582 w135 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Brand Identity Design" | #1e293b | x1599 y2586
+          FRAME x1441 y2665 w462 h33 
+            FRAME x1441 y2682 w209 h16 
+              T| JetBrains Mono 400 12px  | "Division Prospectus Available" | #64748b | x1441 y2682
+            FRAME x1760 y2682 w143 h16 
+              T| Plus Jakarta Sans 700 12px  | "View Division Syllabus →" | #ff3b00 | x1760 y2682
+        FRAME x1968 y2310 w528 h421 f=#f8fafc bg=#f8fafc
+          FRAME x2001 y2343 w462 h322 
+            FRAME x2001 y2343 w462 h23 
+              FRAME x2001 y2346 w70 h16 
+                T| JetBrains Mono 700 12px UPPER | "SCHOOL 02" | #ff3b00 | x2001 y2346
+              FRAME x2368 y2343 w95 h23 f=#ffffff bg=#ffffff
+                T| JetBrains Mono 500 11px  | "10 Programs" | #475569 | x2379 y2346
+            FRAME x2001 y2374 w462 h72 
+              T| Syne 800 24px  | "Software & Web\nDevelopment" | #0f172a | x2001 y2382
+            FRAME x2001 y2454 w462 h39 
+              T| Plus Jakarta Sans 400 12px  | "Frontend, backend, mobile engineering, and full-stack software development\nwith enterprise best practices." | #475569 | x2001 y2454
+            FRAME x2001 y2501 w462 h140 
+              FRAME x2001 y2517 w171 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Frontend Web Development" | #1e293b | x2012 y2521
+              FRAME x2178 y2517 w143 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Backend Development" | #1e293b | x2189 y2521
+              FRAME x2001 y2549 w150 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Full-Stack Development" | #1e293b | x2012 y2553
+              FRAME x2157 y2549 w136 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Software Engineering" | #1e293b | x2168 y2553
+              FRAME x2299 y2549 w143 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Mobile Application Dev" | #1e293b | x2310 y2553
+              FRAME x2001 y2582 w133 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Python Programming" | #1e293b | x2012 y2586
+              FRAME x2140 y2582 w150 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "JavaScript Programming" | #1e293b | x2151 y2586
+              FRAME x2296 y2582 w154 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "WordPress Development" | #1e293b | x2307 y2586
+              FRAME x2001 y2614 w145 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Database Management" | #1e293b | x2012 y2618
+              FRAME x2152 y2614 w113 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "API Development" | #1e293b | x2163 y2618
+          FRAME x2001 y2665 w462 h33 
+            FRAME x2001 y2682 w209 h16 
+              T| JetBrains Mono 400 12px  | "Division Prospectus Available" | #64748b | x2001 y2682
+            FRAME x2320 y2682 w143 h16 
+              T| Plus Jakarta Sans 700 12px  | "View Division Syllabus →" | #ff3b00 | x2320 y2682
+        FRAME x1408 y2762 w528 h389 f=#f8fafc bg=#f8fafc
+          FRAME x1441 y2795 w462 h257 
+            FRAME x1441 y2795 w462 h23 
+              FRAME x1441 y2799 w70 h16 
+                T| JetBrains Mono 700 12px UPPER | "SCHOOL 03" | #ff3b00 | x1441 y2799
+              FRAME x1815 y2795 w88 h23 f=#ffffff bg=#ffffff
+                T| JetBrains Mono 500 11px  | "8 Programs" | #475569 | x1826 y2798
+            FRAME x1441 y2826 w462 h72 
+              T| Syne 800 24px  | "Data & Business\nIntelligence" | #0f172a | x1441 y2834
+            FRAME x1441 y2906 w462 h39 
+              T| Plus Jakarta Sans 400 12px  | "Data analysis, business intelligence, database management, and visualization for\ndata-informed decision-making." | #475569 | x1441 y2906
+            FRAME x1441 y2953 w462 h75 
+              FRAME x1441 y2969 w97 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Data Analytics" | #1e293b | x1452 y2973
+              FRAME x1544 y2969 w92 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Data Science" | #1e293b | x1555 y2973
+              FRAME x1641 y2969 w132 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Business Intelligence" | #1e293b | x1652 y2973
+              FRAME x1780 y2969 w103 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Microsoft Excel" | #1e293b | x1791 y2973
+              FRAME x1441 y3002 w45 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "SQL" | #1e293b | x1452 y3006
+              FRAME x1492 y3002 w68 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Power BI" | #1e293b | x1503 y3006
+              FRAME x1566 y3002 w63 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Tableau" | #1e293b | x1577 y3006
+              FRAME x1634 y3002 w114 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Data Visualization" | #1e293b | x1645 y3006
+          FRAME x1441 y3085 w462 h33 
+            FRAME x1441 y3102 w209 h16 
+              T| JetBrains Mono 400 12px  | "Division Prospectus Available" | #64748b | x1441 y3102
+            FRAME x1760 y3102 w143 h16 
+              T| Plus Jakarta Sans 700 12px  | "View Division Syllabus →" | #ff3b00 | x1760 y3102
+        FRAME x1968 y2762 w528 h389 f=#f8fafc bg=#f8fafc
+          FRAME x2001 y2795 w462 h290 
+            FRAME x2001 y2795 w462 h23 
+              FRAME x2001 y2799 w70 h16 
+                T| JetBrains Mono 700 12px UPPER | "SCHOOL 04" | #ff3b00 | x2001 y2799
+              FRAME x2375 y2795 w88 h23 f=#ffffff bg=#ffffff
+                T| JetBrains Mono 500 11px  | "9 Programs" | #475569 | x2386 y2798
+            FRAME x2001 y2826 w462 h72 
+              T| Syne 800 24px  | "AI & Emerging\nTechnologies" | #0f172a | x2001 y2834
+            FRAME x2001 y2906 w462 h39 
+              T| Plus Jakarta Sans 400 12px  | "Machine learning, generative AI, automation, cloud platforms, and emerging tech\nparadigms shaping the future." | #475569 | x2001 y2906
+            FRAME x2001 y2953 w462 h108 
+              FRAME x2001 y2969 w109 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "AI Fundamentals" | #1e293b | x2012 y2973
+              FRAME x2116 y2969 w93 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Generative AI" | #1e293b | x2127 y2973
+              FRAME x2215 y2969 w127 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Prompt Engineering" | #1e293b | x2226 y2973
+              FRAME x2347 y2969 w114 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Machine Learning" | #1e293b | x2358 y2973
+              FRAME x2001 y3002 w96 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "AI Automation" | #1e293b | x2012 y3006
+              FRAME x2103 y3002 w116 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Cloud Computing" | #1e293b | x2114 y3006
+              FRAME x2225 y3002 w70 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Robotics" | #1e293b | x2236 y3006
+              FRAME x2301 y3002 w113 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Internet of Things" | #1e293b | x2312 y3006
+              FRAME x2001 y3034 w157 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Blockchain Fundamentals" | #1e293b | x2012 y3038
+          FRAME x2001 y3085 w462 h33 
+            FRAME x2001 y3102 w209 h16 
+              T| JetBrains Mono 400 12px  | "Division Prospectus Available" | #64748b | x2001 y3102
+            FRAME x2320 y3102 w143 h16 
+              T| Plus Jakarta Sans 700 12px  | "View Division Syllabus →" | #ff3b00 | x2320 y3102
+        FRAME x1408 y3182 w528 h389 f=#f8fafc bg=#f8fafc
+          FRAME x1441 y3215 w462 h290 
+            FRAME x1441 y3215 w462 h23 
+              FRAME x1441 y3219 w70 h16 
+                T| JetBrains Mono 700 12px UPPER | "SCHOOL 05" | #ff3b00 | x1441 y3219
+              FRAME x1815 y3215 w88 h23 f=#ffffff bg=#ffffff
+                T| JetBrains Mono 500 11px  | "8 Programs" | #475569 | x1826 y3218
+            FRAME x1441 y3246 w462 h72 
+              T| Syne 800 24px  | "Cybersecurity & IT\nInfrastructure" | #0f172a | x1441 y3254
+            FRAME x1441 y3326 w462 h39 
+              T| Plus Jakarta Sans 400 12px  | "Network defense, cloud operations, systems security, ethical hacking, and\nresilient infrastructure engineering." | #475569 | x1441 y3326
+            FRAME x1441 y3373 w462 h108 
+              FRAME x1441 y3389 w174 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Cybersecurity Fundamentals" | #1e293b | x1452 y3393
+              FRAME x1621 y3389 w103 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Ethical Hacking" | #1e293b | x1632 y3393
+              FRAME x1729 y3389 w146 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Network Administration" | #1e293b | x1740 y3393
+              FRAME x1441 y3422 w119 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Cloud Engineering" | #1e293b | x1452 y3426
+              FRAME x1566 y3422 w128 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Linux Administration" | #1e293b | x1577 y3426
+              FRAME x1699 y3422 w76 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "IT Support" | #1e293b | x1710 y3426
+              FRAME x1782 y3422 w65 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "DevOps" | #1e293b | x1793 y3426
+              FRAME x1441 y3454 w146 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Systems Administration" | #1e293b | x1452 y3458
+          FRAME x1441 y3505 w462 h33 
+            FRAME x1441 y3522 w209 h16 
+              T| JetBrains Mono 400 12px  | "Division Prospectus Available" | #64748b | x1441 y3522
+            FRAME x1760 y3522 w143 h16 
+              T| Plus Jakarta Sans 700 12px  | "View Division Syllabus →" | #ff3b00 | x1760 y3522
+        FRAME x1968 y3182 w528 h389 f=#f8fafc bg=#f8fafc
+          FRAME x2001 y3215 w462 h290 
+            FRAME x2001 y3215 w462 h23 
+              FRAME x2001 y3219 w70 h16 
+                T| JetBrains Mono 700 12px UPPER | "SCHOOL 06" | #ff3b00 | x2001 y3219
+              FRAME x2375 y3215 w88 h23 f=#ffffff bg=#ffffff
+                T| JetBrains Mono 500 11px  | "9 Programs" | #475569 | x2386 y3218
+            FRAME x2001 y3246 w462 h72 
+              T| Syne 800 24px  | "Product, Business &\nDigital Growth" | #0f172a | x2001 y3254
+            FRAME x2001 y3326 w462 h39 
+              T| Plus Jakarta Sans 400 12px  | "Product leadership, agile project execution, marketing analytics, business\nstrategy, and digital commerce." | #475569 | x2001 y3326
+            FRAME x2001 y3373 w462 h108 
+              FRAME x2001 y3389 w137 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Product Management" | #1e293b | x2012 y3393
+              FRAME x2144 y3389 w113 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Business Analysis" | #1e293b | x2155 y3393
+              FRAME x2263 y3389 w132 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Project Management" | #1e293b | x2274 y3393
+              FRAME x2001 y3422 w111 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Digital Marketing" | #1e293b | x2012 y3426
+              FRAME x2118 y3422 w161 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Social Media Management" | #1e293b | x2129 y3426
+              FRAME x2284 y3422 w45 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "SEO" | #1e293b | x2295 y3426
+              FRAME x2336 y3422 w117 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Growth Marketing" | #1e293b | x2347 y3426
+              FRAME x2001 y3454 w164 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "E-commerce Management" | #1e293b | x2012 y3458
+              FRAME x2171 y3454 w113 h27 f=#ffffff bg=#ffffff
+                T| Plus Jakarta Sans 500 11px  | "Entrepreneurship" | #1e293b | x2182 y3458
+          FRAME x2001 y3505 w462 h33 
+            FRAME x2001 y3522 w209 h16 
+              T| JetBrains Mono 400 12px  | "Division Prospectus Available" | #64748b | x2001 y3522
+            FRAME x2320 y3522 w143 h16 
+              T| Plus Jakarta Sans 700 12px  | "View Division Syllabus →" | #ff3b00 | x2320 y3522
+  FRAME x1312 y3666 w1280 h447 f=#f8fafc bg=#f8fafc "Section - Interactive Program Finder Widget"
+    FRAME x1408 y3731 w1088 h317 f=#ffffff bg=#ffffff
+      FRAME x1457 y3780 w576 h120 
+        FRAME x1457 y3780 w576 h16 
+          T| JetBrains Mono 700 12px UPPER | "PROGRAM FINDER" | #ff3b00 | x1457 y3780
+        FRAME x1457 y3800 w576 h72 
+          T| Syne 800 30px  | "Find the right program\nfor your ambition." | #0f172a | x1457 y3800
+        FRAME x1457 y3876 w576 h24 
+          T| Plus Jakarta Sans 400 14px  | "Select your intended track and background. Match with relevant syllabi and cohorts." | #475569 | x1457 y3880
+      RECTANGLE x2255 y3807 w320 h320 f=#ff3b00
+      FRAME x1457 y3932 w990 h67 
+        FRAME x1457 y3932 w236 h67 
+          FRAME x1457 y3932 w236 h17 
+            T| JetBrains Mono 700 11px UPPER | "1. DIVISION / SCHOOL" | #475569 | x1457 y3932
+          FRAME x1457 y3957 w236 h42 f=#f8fafc bg=#f8fafc
+            FRAME x1666 y3969 w18 h18 
+              VECTOR x1671 y3976 w7 h4 
+            FRAME x1472 y3970 w206 h16 
+              T| Plus Jakarta Sans 500 12px  | "All Academic Divisions" | #0f172a | x1472 y3970
+        FRAME x1709 y3932 w236 h67 
+          FRAME x1709 y3932 w236 h17 
+            T| JetBrains Mono 700 11px UPPER | "2. EXPERIENCE LEVEL" | #475569 | x1709 y3932
+          FRAME x1709 y3957 w236 h42 f=#f8fafc bg=#f8fafc
+            FRAME x1917 y3969 w18 h18 
+              VECTOR x1922 y3976 w7 h4 
+            FRAME x1724 y3970 w206 h16 
+              T| Plus Jakarta Sans 500 12px  | "Complete beginner (Foundation)" | #0f172a | x1724 y3970
+        FRAME x1960 y3932 w236 h67 
+          FRAME x1960 y3932 w236 h17 
+            T| JetBrains Mono 700 11px UPPER | "3. LEARNING FORMAT" | #475569 | x1960 y3932
+          FRAME x1960 y3957 w236 h42 f=#f8fafc bg=#f8fafc
+            FRAME x2169 y3969 w18 h18 
+              VECTOR x2174 y3976 w7 h4 
+            FRAME x1975 y3970 w206 h16 
+              T| Plus Jakarta Sans 500 12px  | "Weekend & Evening Cohort (Part-time)" | #0f172a | x1975 y3970
+        FRAME x2212 y3955 w236 h44 f=#ff3b00 bg=#ff3b00 "Button"
+          RECTANGLE x2212 y3955 w236 h44 f=#ffffff "Button:shadow"
+          T| Plus Jakarta Sans 800 12px UPPER | "DISCOVER PROGRAMS →" | #ffffff | x2248 y3969
+  FRAME x1312 y4113 w1280 h552 f=#f8fafc bg=#f8fafc "Section - Educational Philosophy"
+    FRAME x1376 y4194 w1152 h390 
+      FRAME x1408 y4194 w768 h176 
+        FRAME x1408 y4194 w768 h16 
+          T| JetBrains Mono 700 12px UPPER | "GROWTH STAGES" | #ff3b00 | x1408 y4194
+        FRAME x1408 y4218 w768 h120 
+          T| Syne 800 36px  | "From Curiosity to\nCapability. One Step at a\nTime." | #0f172a | x1408 y4218
+        FRAME x1408 y4346 w768 h24 
+          T| Plus Jakarta Sans 400 14px  | "A structured five-phase progression that systematically transforms raw interest into technical mastery." | #475569 | x1408 y4350
+      FRAME x1408 y4426 w1088 h158 
+        FRAME x1408 y4426 w205 h158 f=#ffffff bg=#ffffff
+          FRAME x1429 y4447 w163 h16 
+            T| JetBrains Mono 700 12px  | "STAGE 01" | #ff3b00 | x1429 y4447
+          FRAME x1429 y4467 w163 h28 
+            T| Plus Jakarta Sans 700 16px  | "Discover" | #0f172a | x1429 y4471
+          FRAME x1429 y4499 w163 h64 
+            T| Plus Jakarta Sans 400 12px  | "Explore disciplines,\nunderstand industry\nlandscapes, and identify\nyour technical calling." | #475569 | x1429 y4499
+        FRAME x1629 y4426 w205 h158 f=#ffffff bg=#ffffff
+          FRAME x1650 y4447 w163 h16 
+            T| JetBrains Mono 700 12px  | "STAGE 02" | #ff3b00 | x1650 y4447
+          FRAME x1650 y4467 w163 h28 
+            T| Plus Jakarta Sans 700 16px  | "Learn" | #0f172a | x1650 y4471
+          FRAME x1650 y4499 w163 h64 
+            T| Plus Jakarta Sans 400 12px  | "Acquire core concepts,\nsyntax, workflows, and\nfoundational technical\nprinciples." | #475569 | x1650 y4499
+        FRAME x1850 y4426 w205 h158 f=#ffffff bg=#ffffff
+          FRAME x1871 y4447 w163 h16 
+            T| JetBrains Mono 700 12px  | "STAGE 03" | #ff3b00 | x1871 y4447
+          FRAME x1871 y4467 w163 h28 
+            T| Plus Jakarta Sans 700 16px  | "Practice" | #0f172a | x1871 y4471
+          FRAME x1871 y4499 w163 h64 
+            T| Plus Jakarta Sans 400 12px  | "Apply knowledge through\nrepetitive exercises, labs,\ndebugging scenarios, and\npair drills." | #475569 | x1871 y4499
+        FRAME x2070 y4426 w205 h158 f=#ffffff bg=#ffffff
+          FRAME x2091 y4447 w163 h16 
+            T| JetBrains Mono 700 12px  | "STAGE 04" | #ff3b00 | x2091 y4447
+          FRAME x2091 y4467 w163 h28 
+            T| Plus Jakarta Sans 700 16px  | "Create" | #0f172a | x2091 y4471
+          FRAME x2091 y4499 w163 h64 
+            T| Plus Jakarta Sans 400 12px  | "Build original, production-\nready capstone systems\nthat demonstrate\nautonomous capability." | #475569 | x2091 y4499
+        FRAME x2291 y4426 w205 h158 f=#ffffff bg=#ffffff
+          FRAME x2312 y4447 w163 h16 
+            T| JetBrains Mono 700 12px  | "STAGE 05" | #ff3b00 | x2312 y4447
+          FRAME x2312 y4467 w163 h28 
+            T| Plus Jakarta Sans 700 16px  | "Evolve" | #0f172a | x2312 y4471
+          FRAME x2312 y4499 w163 h64 
+            T| Plus Jakarta Sans 400 12px  | "Continuously adapt to\nemerging tools, lead\ntechnical pods, and expand\nprofessional impact." | #475569 | x2312 y4499
+  FRAME x1312 y4665 w1280 h552 f=#101114 bg=#101114 "Section - Growth Stages Framework"
+    FRAME x1376 y4746 w1152 h390 
+      FRAME x1408 y4746 w768 h176 
+        FRAME x1408 y4746 w768 h16 
+          T| JetBrains Mono 700 12px UPPER | "GROWTH STAGES" | #ff3b00 | x1408 y4746
+        FRAME x1408 y4770 w768 h120 
+          T| Syne 800 36px  | "From Curiosity to\nCapability. One Step at a\nTime." | #ffffff | x1408 y4770
+        FRAME x1408 y4898 w768 h24 
+          T| Plus Jakarta Sans 400 14px  | "A structured five-phase progression that systematically transforms raw interest into technical mastery." | #a1a1aa | x1408 y4902
+      FRAME x1408 y4978 w1088 h158 
+        FRAME x1408 y4978 w205 h158 f=#141518 bg=#141518
+          FRAME x1429 y4999 w163 h16 
+            T| JetBrains Mono 700 12px  | "STAGE 01" | #ff3b00 | x1429 y4999
+          FRAME x1429 y5019 w163 h28 
+            T| Plus Jakarta Sans 700 16px  | "Discover" | #ffffff | x1429 y5023
+          FRAME x1429 y5051 w163 h64 
+            T| Plus Jakarta Sans 400 12px  | "Explore disciplines,\nunderstand industry\nlandscapes, and identify\nyour technical calling." | #a1a1aa | x1429 y5051
+        FRAME x1629 y4978 w205 h158 f=#141518 bg=#141518
+          FRAME x1650 y4999 w163 h16 
+            T| JetBrains Mono 700 12px  | "STAGE 02" | #ff3b00 | x1650 y4999
+          FRAME x1650 y5019 w163 h28 
+            T| Plus Jakarta Sans 700 16px  | "Learn" | #ffffff | x1650 y5023
+          FRAME x1650 y5051 w163 h64 
+            T| Plus Jakarta Sans 400 12px  | "Acquire core concepts,\nsyntax, workflows, and\nfoundational technical\nprinciples." | #a1a1aa | x1650 y5051
+        FRAME x1850 y4978 w205 h158 f=#141518 bg=#141518
+          FRAME x1871 y4999 w163 h16 
+            T| JetBrains Mono 700 12px  | "STAGE 03" | #ff3b00 | x1871 y4999
+          FRAME x1871 y5019 w163 h28 
+            T| Plus Jakarta Sans 700 16px  | "Practice" | #ffffff | x1871 y5023
+          FRAME x1871 y5051 w163 h64 
+            T| Plus Jakarta Sans 400 12px  | "Apply knowledge through\nrepetitive exercises, labs,\ndebugging scenarios, and\npair drills." | #a1a1aa | x1871 y5051
+        FRAME x2070 y4978 w205 h158 f=#141518 bg=#141518
+          FRAME x2091 y4999 w163 h16 
+            T| JetBrains Mono 700 12px  | "STAGE 04" | #ff3b00 | x2091 y4999
+          FRAME x2091 y5019 w163 h28 
+            T| Plus Jakarta Sans 700 16px  | "Create" | #ffffff | x2091 y5023
+          FRAME x2091 y5051 w163 h64 
+            T| Plus Jakarta Sans 400 12px  | "Build original, production-\nready capstone systems\nthat demonstrate\nautonomous capability." | #a1a1aa | x2091 y5051
+        FRAME x2291 y4978 w205 h158 f=#141518 bg=#141518
+          FRAME x2312 y4999 w163 h16 
+            T| JetBrains Mono 700 12px  | "STAGE 05" | #ff3b00 | x2312 y4999
+          FRAME x2312 y5019 w163 h28 
+            T| Plus Jakarta Sans 700 16px  | "Evolve" | #ffffff | x2312 y5023
+          FRAME x2312 y5051 w163 h64 
+            T| Plus Jakarta Sans 400 12px  | "Continuously adapt to\nemerging tools, lead\ntechnical pods, and expand\nprofessional impact." | #a1a1aa | x2312 y5051
+  FRAME x1312 y5217 w1280 h774 f=#ffffff bg=#ffffff "Enterprise & Agency Infrastructure Section"
+    FRAME x1408 y5313 w1088 h582 
+      FRAME x1408 y5313 w520 h582 
+        FRAME x1408 y5313 w520 h16 
+          T| JetBrains Mono 700 12px UPPER | "AGENCY & ENTERPRISE SOLUTIONS" | #ff3b00 | x1408 y5313
+        FRAME x1408 y5337 w520 h160 
+          T| Syne 800 36px  | "Need Custom\nTechnology Built\nor Engineering\nTalent Deployed?" | #0f172a | x1408 y5337
+        FRAME x1408 y5505 w520 h104 
+          T| Plus Jakarta Sans 400 16px  | "Beyond our academy, TEKFORGE operates a specialized digital\nagency and talent deployment pipeline. We partner with startups,\nscale-ups, and established enterprises to design, develop, and scale\nproduction systems." | #475569 | x1408 y5513
+        FRAME x1408 y5617 w520 h204 
+          FRAME x1408 y5633 w520 h52 
+            FRAME x1408 y5633 w18 h30 
+              VECTOR x1408 y5635 w18 h28 f=#ff3b00
+            FRAME x1438 y5633 w466 h52 
+              FRAME x1438 y5633 w466 h20 
+                T| Plus Jakarta Sans 700 14px  | "Dedicated Engineering Pods" | #0f172a | x1438 y5633
+              FRAME x1438 y5653 w466 h32 
+                T| Plus Jakarta Sans 400 12px  | "Pre-vetted, stack-aligned software engineering and design squads integrated into\nyour team." | #475569 | x1438 y5653
+          FRAME x1408 y5701 w520 h52 
+            FRAME x1408 y5701 w18 h30 
+              VECTOR x1408 y5703 w18 h28 f=#ff3b00
+            FRAME x1438 y5701 w428 h52 
+              FRAME x1438 y5701 w428 h20 
+                T| Plus Jakarta Sans 700 14px  | "Full-Cycle Digital Product Development" | #0f172a | x1438 y5701
+              FRAME x1438 y5721 w428 h32 
+                T| Plus Jakarta Sans 400 12px  | "From scoping and architecture to cloud-native implementation, testing, and\ncontinuous maintenance." | #475569 | x1438 y5721
+          FRAME x1408 y5769 w520 h52 
+            FRAME x1408 y5769 w18 h30 
+              VECTOR x1408 y5771 w18 h28 f=#ff3b00
+            FRAME x1438 y5769 w464 h52 
+              FRAME x1438 y5769 w464 h20 
+                T| Plus Jakarta Sans 700 14px  | "Contract, Payroll & Compliance Management" | #0f172a | x1438 y5769
+              FRAME x1438 y5789 w464 h32 
+                T| Plus Jakarta Sans 400 12px  | "Seamless localized contracting and multi-currency payroll infrastructure for cross-\nborder talent." | #475569 | x1438 y5789
+        FRAME x1408 y5829 w520 h66 
+          FRAME x1408 y5854 w207 h40 f=#ff3b00 bg=#ff3b00
+            RECTANGLE x1408 y5854 w207 h40 f=#ffffff
+            T| Plus Jakarta Sans 800 12px UPPER | "ENGAGE OUR AGENCY →" | #ffffff | x1432 y5866
+          FRAME x1631 y5853 w187 h42 f=#f8fafc bg=#f8fafc
+            T| Plus Jakarta Sans 700 12px  | "Review Talent Rosters ↗" | #0f172a | x1656 y5866
+      FRAME x1976 y5376 w520 h456 
+        FRAME x1976 y5376 w520 h456 f=#f8fafc bg=#f8fafc
+          RECTANGLE x1976 y5376 w520 h456 f=#ffffff
+          FRAME x2009 y5409 w454 h38 
+            FRAME x2009 y5412 w223 h16 
+              T| JetBrains Mono 700 12px  | "ENTERPRISE TALENT SPECIFICATION" | #64748b | x2009 y5412
+            FRAME x2345 y5409 w118 h21 f=#ff3b00 bg=#ff3b00
+              T| JetBrains Mono 700 10px  | "VERIFIED POD #08" | #ff3b00 | x2356 y5412
+          FRAME x2009 y5471 w454 h254 
+            FRAME x2009 y5471 w454 h74 f=#ffffff bg=#ffffff
+              FRAME x2026 y5488 w238 h40 
+                FRAME x2026 y5488 w238 h16 
+                  T| Plus Jakarta Sans 700 12px  | "Fullstack Platform Squad" | #0f172a | x2026 y5488
+                T| Plus Jakarta Sans 400 11px  | "TypeScript · Next.js · Node · PostgreSQL · AWS" | #64748b | x2026 y5509
+              FRAME x2410 y5500 w36 h16 
+                T| JetBrains Mono 700 12px  | "Ready" | #ff3b00 | x2410 y5500
+            FRAME x2009 y5561 w454 h74 f=#ffffff bg=#ffffff
+              FRAME x2026 y5578 w211 h40 
+                FRAME x2026 y5578 w211 h16 
+                  T| Plus Jakarta Sans 700 12px  | "Applied AI & LLM Automation Unit" | #0f172a | x2026 y5578
+                T| Plus Jakarta Sans 400 11px  | "Python · LangChain · Vector DBs · FastAPI" | #64748b | x2026 y5599
+              FRAME x2410 y5590 w36 h16 
+                T| JetBrains Mono 700 12px  | "Ready" | #ff3b00 | x2410 y5590
+            FRAME x2009 y5651 w454 h74 f=#ffffff bg=#ffffff
+              FRAME x2026 y5668 w218 h40 
+                FRAME x2026 y5668 w218 h16 
+                  T| Plus Jakarta Sans 700 12px  | "Product Design & Design Systems" | #0f172a | x2026 y5668
+                T| Plus Jakarta Sans 400 11px  | "Figma · Tokens · Accessibility · Prototyping" | #64748b | x2026 y5689
+              FRAME x2410 y5680 w36 h16 
+                T| JetBrains Mono 700 12px  | "Ready" | #ff3b00 | x2410 y5680
+          FRAME x2009 y5749 w454 h50 f=#ffffff bg=#ffffff
+            FRAME x2026 y5766 w169 h16 
+              T| Plus Jakarta Sans 400 12px  | "Average time-to-deployment" | #64748b | x2026 y5766
+            FRAME x2295 y5766 w151 h16 
+              T| JetBrains Mono 700 12px  | "Under 7 Business Days" | #0f172a | x2295 y5766
+  FRAME x1312 y5991 w1280 h900 f=#f8fafc bg=#f8fafc "Section - Evidence & Cohort Graduation Showcase"
+    FRAME x1376 y6088 w1152 h707 
+      FRAME x1408 y6088 w1088 h120 
+        FRAME x1408 y6088 w596 h120 
+          FRAME x1408 y6088 w596 h16 
+            T| JetBrains Mono 700 12px UPPER | "LEARNER EVIDENCE" | #ff3b00 | x1408 y6088
+          FRAME x1408 y6112 w596 h96 
+            T| Syne 800 48px  | "Visible Proof.\nReal Outcomes." | #0f172a | x1408 y6112
+        FRAME x2048 y6168 w448 h40 
+          T| Plus Jakarta Sans 400 14px  | "Every milestone in TEKFORGE is anchored in tangible, inspectable\noutput — from deployed repositories to live graduation demo days." | #475569 | x2048 y6168
+      FRAME x1408 y6256 w1088 h373 f=#0f172a bg=#0f172a
+        FRAME x1409 y6265 w1086 h363 f=IMAGE bg=IMAGE
+        FRAME x1457 y6313 w576 h267 
+          FRAME x1457 y6316 w154 h23 f=#ff3b00 bg=#ff3b00
+            T| JetBrains Mono 700 10px UPPER | "DEMO DAY & MILESTONE" | #ffffff | x1469 y6320
+          FRAME x1457 y6351 w576 h125 
+            T| Syne 800 36px  | "A milestone that\nmakes completed\nwork visible." | #ffffff | x1457 y6355
+          FRAME x1457 y6487 w576 h65 
+            T| Plus Jakarta Sans 500 14px  | "Every graduation is a public showcase where engineering candidates pitch and demo\ntheir capstone systems directly to hiring managers, founders, and industry evaluators." | #e4e4e7 | x1457 y6487
+          T| Plus Jakarta Sans 700 12px  | "View upcoming Demo Day schedule →" | #ffb4a2 | x1457 y6563
+      FRAME x1408 y6678 w1088 h118 
+        FRAME x1408 y6678 w254 h118 f=#ffffff bg=#ffffff
+          FRAME x1433 y6703 w204 h40 
+            T| Syne 800 36px  | "54" | #0f172a | x1497 y6703
+          T| JetBrains Mono 400 12px UPPER | "TARGETED PROGRAMS" | #64748b | x1469 y6753
+        FRAME x1686 y6678 w254 h118 f=#ffffff bg=#ffffff
+          FRAME x1711 y6703 w204 h40 
+            T| Syne 800 36px  | "6" | #0f172a | x1793 y6703
+          T| JetBrains Mono 400 12px UPPER | "ACADEMIC DIVISIONS" | #64748b | x1743 y6753
+        FRAME x1964 y6678 w254 h118 f=#ffffff bg=#ffffff
+          FRAME x1989 y6703 w204 h40 
+            T| Syne 800 36px  | "100%" | #ff3b00 | x2020 y6703
+          T| JetBrains Mono 400 12px UPPER | "PROJECT-DRIVEN" | #64748b | x2036 y6753
+        FRAME x2242 y6678 w254 h118 f=#ffffff bg=#ffffff
+          FRAME x2267 y6703 w204 h40 
+            T| Syne 800 36px  | "Global" | #0f172a | x2275 y6703
+          T| JetBrains Mono 400 12px UPPER | "ONLINE DELIVERY" | #64748b | x2310 y6753
+  FRAME x1312 y6892 w1280 h564 f=#ffffff bg=#ffffff "Section - Institutional Vision & Collaboration Callouts"
+    FRAME x1408 y6972 w1088 h404 f=GRADIENT_LINEAR bg=GRADIENT_LINEAR
+      FRAME x1473 y7037 w958 h16 
+        T| JetBrains Mono 700 12px UPPER | "COLLABORATION & ADMISSIONS" | #ff3b00 | x1843 y7037
+      FRAME x1473 y7065 w958 h96 
+        T| Syne 800 48px  | "Ready to Forge Your\nTechnical Future?" | #0f172a | x1580 y7065
+      FRAME x1616 y7173 w672 h52 
+        T| Plus Jakarta Sans 500 16px  | "Whether you are seeking personal career transformation, enterprise talent acquisition, or\ncustom software delivery, our team is prepared to guide your next phase." | #475569 | x1616 y7177
+      RECTANGLE x1702 y7049 w500 h250 f=#ff3b00
+      FRAME x1473 y7237 w958 h74 
+        FRAME x1709 y7258 w234 h52 f=#ff3b00 bg=#ff3b00
+          RECTANGLE x1709 y7258 w234 h52 f=#ffffff
+          T| Plus Jakarta Sans 800 14px  | "Apply For Next Cohort →" | #ffffff | x1741 y7274
+        FRAME x1958 y7257 w237 h54 f=#ffffff bg=#ffffff
+          T| Plus Jakarta Sans 700 14px  | "Speak With Admissions ↗" | #0f172a | x1991 y7274
+  FRAME x1312 y7456 w1280 h505 f=#f8fafc bg=#f8fafc "Footer"
+    FRAME x1376 y7521 w1152 h392 
+      FRAME x1408 y7521 w1088 h279 
+        FRAME x1408 y7521 w341 h279 
+          FRAME x1408 y7521 w157 h36 
+            FRAME x1408 y7521 w36 h36 f=#101114 bg=#101114
+              FRAME x1413 y7525 w26 h28 f=IMAGE bg=IMAGE
+            T| Syne 800 20px  | "TEKFORGE" | #0f172a | x1454 y7525
+          FRAME x1408 y7573 w341 h59 
+            T| Plus Jakarta Sans 400 12px  | "A premier technology education and applied innovation\ninstitution forging high-demand engineering talent and\nenterprise-grade software solutions." | #475569 | x1408 y7573
+          FRAME x1408 y7648 w341 h96 
+            FRAME x1408 y7656 w341 h20 
+              FRAME x1408 y7656 w14 h20 
+                VECTOR x1408 y7656 w14 h20 f=#ff3b00
+              FRAME x1430 y7658 w79 h16 
+                T| JetBrains Mono 400 12px  | "Admissions:" | #334155 | x1430 y7658
+              FRAME x1517 y7658 w137 h16 
+                T| JetBrains Mono 700 12px  | "tekforge7@gmail.com" | #ff3b00 | x1517 y7658
+            FRAME x1408 y7684 w341 h20 
+              FRAME x1408 y7684 w14 h20 
+                VECTOR x1408 y7684 w14 h20 f=#ff3b00
+              FRAME x1430 y7686 w79 h16 
+                T| JetBrains Mono 400 12px  | "Enterprise:" | #334155 | x1430 y7686
+              FRAME x1517 y7686 w130 h16 
+                T| JetBrains Mono 700 12px  | "+1 (800) 555-FORGE" | #0f172a | x1517 y7686
+            FRAME x1408 y7712 w341 h32 
+              FRAME x1408 y7718 w14 h20 
+                VECTOR x1408 y7718 w14 h20 f=#ff3b00
+              FRAME x1430 y7712 w83 h32 
+                T| JetBrains Mono 400 12px  | "Innovation\nHub:" | #334155 | x1430 y7712
+              FRAME x1521 y7712 w228 h32 
+                T| JetBrains Mono 400 12px  | "100 Innovation Way, Tech\nDistrict, SF, CA" | #334155 | x1521 y7712
+          FRAME x1408 y7760 w341 h40 
+            FRAME x1408 y7768 w32 h32 f=#ffffff bg=#ffffff
+              FRAME x1416 y7776 w16 h16 
+                VECTOR x1416 y7776 w16 h16 f=#334155
+            FRAME x1452 y7768 w32 h32 f=#ffffff bg=#ffffff "Link - Instagram"
+              FRAME x1460 y7776 w16 h16 
+                VECTOR x1460 y7776 w16 h16 f=#334155
+            FRAME x1496 y7768 w32 h32 f=#ffffff bg=#ffffff
+              FRAME x1505 y7777 w14 h14 
+                VECTOR x1506 y7778 w13 h11 f=#334155
+            FRAME x1540 y7768 w32 h32 f=#ffffff bg=#ffffff
+              FRAME x1548 y7776 w16 h16 
+                VECTOR x1548 y7778 w16 h11 f=#334155
+        FRAME x1781 y7521 w155 h279 
+          FRAME x1781 y7521 w155 h16 
+            T| JetBrains Mono 700 12px UPPER | "NAVIGATION" | #0f172a | x1781 y7521
+          FRAME x1781 y7553 w155 h146 
+            FRAME x1781 y7553 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Home" | #475569 | x1781 y7553
+            FRAME x1781 y7579 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "About" | #475569 | x1781 y7579
+            FRAME x1781 y7605 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Academy" | #475569 | x1781 y7605
+            FRAME x1781 y7631 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Agency" | #475569 | x1781 y7631
+            FRAME x1781 y7657 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Community" | #475569 | x1781 y7657
+            FRAME x1781 y7683 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Contact" | #475569 | x1781 y7683
+        FRAME x1968 y7521 w155 h279 
+          FRAME x1968 y7521 w155 h16 
+            T| JetBrains Mono 700 12px UPPER | "ACADEMY" | #0f172a | x1968 y7521
+          FRAME x1968 y7553 w155 h120 
+            FRAME x1968 y7553 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "All Programs" | #475569 | x1968 y7553
+            FRAME x1968 y7579 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "6 Academic Divisions" | #475569 | x1968 y7579
+            FRAME x1968 y7605 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Admissions & Tuition" | #475569 | x1968 y7605
+            FRAME x1968 y7631 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Learning Methodology" | #475569 | x1968 y7631
+            FRAME x1968 y7657 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Enterprise Scholarships" | #475569 | x1968 y7657
+        FRAME x2155 y7521 w155 h279 
+          FRAME x2155 y7521 w155 h16 
+            T| JetBrains Mono 700 12px UPPER | "AGENCY" | #0f172a | x2155 y7521
+          FRAME x2155 y7553 w155 h168 
+            FRAME x2155 y7553 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Deploy Engineering Talent" | #475569 | x2155 y7553
+            FRAME x2155 y7579 w155 h32 
+              T| Plus Jakarta Sans 400 12px  | "Dedicated Engineering\nPods" | #475569 | x2155 y7579
+            FRAME x2155 y7621 w155 h32 
+              T| Plus Jakarta Sans 400 12px  | "Full-Cycle Product\nDevelopment" | #475569 | x2155 y7621
+            FRAME x2155 y7663 w155 h32 
+              T| Plus Jakarta Sans 400 12px  | "Case Studies & Shipped\nWork" | #475569 | x2155 y7663
+            FRAME x2155 y7705 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Partner Inquiries" | #475569 | x2155 y7705
+        FRAME x2341 y7521 w155 h279 
+          FRAME x2341 y7521 w155 h16 
+            T| JetBrains Mono 700 12px UPPER | "COMMUNITY" | #0f172a | x2341 y7521
+          FRAME x2341 y7553 w155 h120 
+            FRAME x2341 y7553 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Demo Day Showcase" | #475569 | x2341 y7553
+            FRAME x2341 y7579 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Alumni Network" | #475569 | x2341 y7579
+            FRAME x2341 y7605 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Open Source Guild" | #475569 | x2341 y7605
+            FRAME x2341 y7631 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Mentorship Network" | #475569 | x2341 y7631
+            FRAME x2341 y7657 w155 h16 
+              T| Plus Jakarta Sans 400 12px  | "Industry Hackathons" | #475569 | x2341 y7657
+      FRAME x1408 y7863 w1088 h49 
+        FRAME x1408 y7896 w518 h16 
+          T| JetBrains Mono 400 12px  | "© 2026 TEKFORGE. All rights reserved. Technology Education & Innovation." | #64748b | x1408 y7896
+        FRAME x2110 y7896 w386 h16 
+          FRAME x2110 y7896 w101 h16 
+            T| JetBrains Mono 400 12px  | "Privacy Policy" | #64748b | x2110 y7896
+          FRAME x2234 y7896 w144 h16 
+            T| JetBrains Mono 400 12px  | "Terms and Conditions" | #64748b | x2234 y7896
+          FRAME x2402 y7896 w94 h16 
+            T| JetBrains Mono 400 12px  | "Academic Code" | #64748b | x2402 y7896
